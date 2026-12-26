@@ -1,0 +1,40 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 20. Việc cần rút: 38, rút đúng 29.
+Đề nghị sai: 8. Tin không có việc: 22, bị đề nghị nhầm 4.
+Thời gian mỗi tin, trung vị 36.1 giây.
+  5: goi hoai an gia han dong thau toi 5/1 nha a
+     cần ["('gia_han', 'IB2600632364', '2027-01-05')"]
+     ra  []
+  6: thầu quang hưng lùi ngày đóng thêm đúng một tuần so với ngày cũ nha anh
+     cần ["('gia_han', 'IB2600638529', '2027-01-06')"]
+     ra  []
+  10: văn thành dời đóng thầu qua thứ sáu mùng tám tháng một dương lịch nghen
+     cần ["('gia_han', 'IB2600638532', '2027-01-08')"]
+     ra  []
+  13: cái gói đuôi ba sáu bốn á trường Hoài Ân á đóng thầu đổi từ hai bảy tháng mười hai qua mười hai tháng một
+     cần ["('gia_han', 'IB2600632364', '2027-01-12')"]
+     ra  ["('gia_han', 'IB2600632364', '2027-01-01')"]
+  16: gói sáu ba tám năm ba hai gia hạn đóng thầu tới ba mốt tháng một năm hai không hai bảy
+     cần ["('gia_han', 'IB2600638532', '2027-01-31')"]
+     ra  ["('gia_han', 'IB2600638532', '2027-01-01')"]
+  24: dạ em báo nhanh máy đào hư hẳn rồi thợ chê không sửa, chỉ huy trưởng thì viết đơn thôi việc sếp duyệt rồi, còn trường Quang Hưng gia hạn đóng thầu tới hai mươi tháng một
+     cần ["('gia_han', 'IB2600638529', '2027-01-20')", "('may_hong', None, None)", "('nghi_viec', None, None)"]
+     ra  ["('gia_han', 'IB2600638529', '2027-02-28')", "('may_hong', None, None)"]
+  25: trưa nay cơm hộp dở quá anh em kêu trời, à mà máy đào gãy trục rồi không dùng được nữa đâu, với lại Văn Thành người ta lùi hạn đóng thầu qua 18/1, mai nhớ mua thêm nước đá nha
+     cần ["('gia_han', 'IB2600638532', '2027-01-18')", "('may_hong', None, None)"]
+     ra  ["('may_hong', None, None)"]
+  26: ba gói đều dời đóng thầu hết, Hoài Ân mùng bốn tháng một, Quang Hưng mùng bảy tháng một, Văn Thành mùng chín tháng một
+     cần ["('gia_han', 'IB2600632364', '2027-01-04')", "('gia_han', 'IB2600638529', '2027-01-07')", "('gia_han', 'IB2600638532', '2027-01-09')"]
+     ra  ["('gia_han', 'IB2600632364', '2027-01-04')", "('gia_han', 'IB2600638529', '2027-01-01')", "('gia_han', 'IB2600638532', '2027-01-09')"]
+  29: anh Mẫu nghỉ việc rồi hả anh sao mấy bữa nay không thấy ảnh
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  34: chỉ huy trưởng sốt xuất huyết nằm viện nghỉ hết tuần này, anh Hùng trông công trường thay
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  36: thằng Tài lái máy đào nghỉ làm luôn rồi, máy còn tốt mà không có ai chạy
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  40: phụ lục gia hạn hợp đồng thi công trường Quang Hưng thêm hai mươi ngày ký xong rồi anh
+     cần []
+     ra  ["('gia_han', 'IB2600638529', '2027-01-19')"]

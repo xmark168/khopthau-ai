@@ -1,0 +1,13 @@
+cht                  mức 1  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/8  
+pccc                 mức 2  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/9  
+tc                   mức 3  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+hd                   mức 1  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+tb                   mức 2  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/6  
+bl:IB2600638532      mức 3  giống bản gốc 99.8%  dòng lệch giữa hai lần 1/9  
+td:IB2600638532      mức 1  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+don:IB2600638532     mức 2  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+bl:IB2600638529      mức 3  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/9  
+td:IB2600638529      mức 1  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+don:IB2600638529     mức 2  giống bản gốc 100.0%  dòng lệch giữa hai lần 0/7  
+
+Trường: 63. Đúng: 63. Đúng nhưng chuyển người: 0. Sai và có chuyển người: 0. Mất, chuyển vàng: 0. SAI MÀ KHÔNG BÁO: 0.

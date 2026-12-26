@@ -1,0 +1,7 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 27. Việc cần rút: 38, rút đúng 37.
+Đề nghị sai: 0. Tin không có việc: 22, bị đề nghị nhầm 0.
+Mô hình: vnptai-hackathon-2026/v-pro, suy luận bật. Thời gian máy chủ trả lời, trung vị 7.2 giây, lâu nhất 19.1 giây.
+  20: Bên mời thầu thông báo gói TH Văn Thành gia hạn thời điểm đóng thầu thêm 60 ngày so với ngày cũ 31/12
+     cần ["('gia_han', 'IB2600638532', '2027-03-01')"]
+     ra  []

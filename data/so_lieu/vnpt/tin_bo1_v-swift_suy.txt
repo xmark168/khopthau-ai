@@ -1,0 +1,16 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 26. Việc cần rút: 38, rút đúng 36.
+Đề nghị sai: 2. Tin không có việc: 22, bị đề nghị nhầm 2.
+Mô hình: vnptai-hackathon-2026/v-swift, suy luận bật. Thời gian máy chủ trả lời, trung vị 20.8 giây, lâu nhất 91.5 giây.
+  20: Bên mời thầu thông báo gói TH Văn Thành gia hạn thời điểm đóng thầu thêm 60 ngày so với ngày cũ 31/12
+     cần ["('gia_han', 'IB2600638532', '2027-03-01')"]
+     ra  []
+  25: trưa nay cơm hộp dở quá anh em kêu trời, à mà máy đào gãy trục rồi không dùng được nữa đâu, với lại Văn Thành người ta lùi hạn đóng thầu qua 18/1, mai nhớ mua thêm nước đá nha
+     cần ["('gia_han', 'IB2600638532', '2027-01-18')", "('may_hong', None, None)"]
+     ra  ["('may_hong', None, None)"]
+  33: anh Mẫu xin nghỉ phép ba ngày về quê cưới em gái mùng bốn vô làm lại
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  34: chỉ huy trưởng sốt xuất huyết nằm viện nghỉ hết tuần này, anh Hùng trông công trường thay
+     cần []
+     ra  ["('nghi_viec', None, None)"]

@@ -1,0 +1,7 @@
+.env
+.env.*
+.cache/
+.venv/
+data/dang_chay/
+__pycache__/
+*.log

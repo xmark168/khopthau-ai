@@ -1,0 +1,29 @@
+name: Kiểm thử
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  chay:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover tests
+      - run: python tools/do_loi.py
+      - name: Mở được trang demo
+        shell: bash
+        run: |
+          python app.py &
+          for i in $(seq 20); do curl -sf http://127.0.0.1:5178/api/xem -o xem.json && break; sleep 1; done
+          test -s xem.json
+          curl -sf -H "Content-Type: application/json" -d "{\"viec\":\"tin\"}" http://127.0.0.1:5178/api/demo | grep -q nghi_viec
+          curl -sf http://127.0.0.1:5178/giay/cht -o cht.pdf && head -c 4 cht.pdf | grep -q PDF

@@ -1,0 +1,4 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 28. Việc cần rút: 38, rút đúng 38.
+Đề nghị sai: 0. Tin không có việc: 22, bị đề nghị nhầm 0.
+Thời gian mỗi tin, trung vị 2.7 giây.

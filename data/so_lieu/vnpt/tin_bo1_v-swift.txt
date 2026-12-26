@@ -1,0 +1,34 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 21. Việc cần rút: 38, rút đúng 31.
+Đề nghị sai: 7. Tin không có việc: 22, bị đề nghị nhầm 3.
+Thời gian mỗi tin, trung vị 36.1 giây.
+  4: E-HSMT gói IB2600638529 vừa sửa đổi, thời điểm đóng thầu mới 09h00 ngày 08/01/2027.
+     cần ["('gia_han', 'IB2600638529', '2027-01-08')"]
+     ra  ["('gia_han', 'IB2600638529', '2027-01-09')"]
+  5: goi hoai an gia han dong thau toi 5/1 nha a
+     cần ["('gia_han', 'IB2600632364', '2027-01-05')"]
+     ra  ["('gia_han', 'IB2600632364', '2027-01-01')"]
+  6: thầu quang hưng lùi ngày đóng thêm đúng một tuần so với ngày cũ nha anh
+     cần ["('gia_han', 'IB2600638529', '2027-01-06')"]
+     ra  []
+  7: trên mạng đấu thầu mới báo gói Hoài Ân được cộng thêm mười ngày nữa mới đóng thầu
+     cần ["('gia_han', 'IB2600632364', '2027-01-06')"]
+     ra  []
+  10: văn thành dời đóng thầu qua thứ sáu mùng tám tháng một dương lịch nghen
+     cần ["('gia_han', 'IB2600638532', '2027-01-08')"]
+     ra  ["('gia_han', 'IB2600638532', '2027-01-11')"]
+  13: cái gói đuôi ba sáu bốn á trường Hoài Ân á đóng thầu đổi từ hai bảy tháng mười hai qua mười hai tháng một
+     cần ["('gia_han', 'IB2600632364', '2027-01-12')"]
+     ra  []
+  22: cả hai gói Văn Thành với Quang Hưng đều dời đóng thầu về mười lăm tháng một nha
+     cần ["('gia_han', 'IB2600638529', '2027-01-15')", "('gia_han', 'IB2600638532', '2027-01-15')"]
+     ra  ["('gia_han', 'IB2600638529', '2027-01-14')", "('gia_han', 'IB2600638532', '2027-01-15')"]
+  29: anh Mẫu nghỉ việc rồi hả anh sao mấy bữa nay không thấy ảnh
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  35: chị Hoa kế toán nghỉ việc luôn rồi sếp ơi, hôm nay bàn giao xong
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  36: thằng Tài lái máy đào nghỉ làm luôn rồi, máy còn tốt mà không có ai chạy
+     cần []
+     ra  ["('may_hong', None, None)"]

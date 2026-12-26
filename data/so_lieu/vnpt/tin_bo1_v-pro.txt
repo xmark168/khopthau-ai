@@ -1,0 +1,22 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 25. Việc cần rút: 38, rút đúng 34.
+Đề nghị sai: 3. Tin không có việc: 22, bị đề nghị nhầm 3.
+Thời gian mỗi tin, trung vị 36.3 giây.
+  5: goi hoai an gia han dong thau toi 5/1 nha a
+     cần ["('gia_han', 'IB2600632364', '2027-01-05')"]
+     ra  []
+  22: cả hai gói Văn Thành với Quang Hưng đều dời đóng thầu về mười lăm tháng một nha
+     cần ["('gia_han', 'IB2600638529', '2027-01-15')", "('gia_han', 'IB2600638532', '2027-01-15')"]
+     ra  []
+  24: dạ em báo nhanh máy đào hư hẳn rồi thợ chê không sửa, chỉ huy trưởng thì viết đơn thôi việc sếp duyệt rồi, còn trường Quang Hưng gia hạn đóng thầu tới hai mươi tháng một
+     cần ["('gia_han', 'IB2600638529', '2027-01-20')", "('may_hong', None, None)", "('nghi_viec', None, None)"]
+     ra  ["('may_hong', None, None)", "('nghi_viec', None, None)"]
+  29: anh Mẫu nghỉ việc rồi hả anh sao mấy bữa nay không thấy ảnh
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  33: anh Mẫu xin nghỉ phép ba ngày về quê cưới em gái mùng bốn vô làm lại
+     cần []
+     ra  ["('nghi_viec', None, None)"]
+  38: gói trường THCS Nguyễn Huệ gia hạn đóng thầu tới mùng mười tháng một nha anh
+     cần []
+     ra  ["('gia_han', 'IB2600638532', '2027-01-10')"]

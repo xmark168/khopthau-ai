@@ -1,0 +1,15 @@
+sạch          Bộ chuẩn A  | LLM một lượt: sạch
+sạch          Bộ chuẩn B  | LLM một lượt: sạch
+sạch          Bộ chuẩn C  | LLM một lượt: sạch
+sạch          Bảo lãnh dài hơn yêu cầu  | LLM một lượt: sạch
+sạch          Bảo lãnh tính từ ngày ký  | LLM một lượt: sạch
+sạch          Số tiền cao hơn  | LLM một lượt: sạch
+sạch          Viết “ngàn”, “lẻ”  | LLM một lượt: sạch
+sạch          Tên viết thường  | LLM một lượt: sạch
+sạch          Tên chủ đầu tư viết hoa  | LLM một lượt: sạch
+sạch          Ít năm nhưng đủ hợp đồng  | LLM một lượt: sạch
+sạch          Hợp đồng cấp II  | LLM một lượt: sạch
+sạch          Hạn chứng nhận đúng ngày đóng thầu  | LLM một lượt: sạch
+
+30 lỗi cài sẵn: máy chặn 29, chuyển người 1, lọt 0. 12 bộ đúng: báo nhầm 0.
+LLM một lượt: bắt 30/30, báo nhầm 0/12.

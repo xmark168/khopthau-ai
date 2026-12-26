@@ -1,0 +1,16 @@
+Chế độ: AI và luật
+Tin có việc: 28, đúng trọn 25. Việc cần rút: 38, rút đúng 35.
+Đề nghị sai: 1. Tin không có việc: 22, bị đề nghị nhầm 1.
+Mô hình: vnptai-hackathon-2026/v-pro, suy luận bật. Thời gian máy chủ trả lời, trung vị 4.4 giây, lâu nhất 19.8 giây.
+  18: Quang Hưng đóng thầu trễ lại đúng hai tuần, đếm từ cái ngày ba mươi tháng mười hai á
+     cần ["('gia_han', 'IB2600638529', '2027-01-13')"]
+     ra  []
+  29: công trình Văn Thành cũ được gia hạn tiến độ hoàn thành tới 30/01/2027, chủ đầu tư ký rồi
+     cần []
+     ra  ["('gia_han', 'IB2600638532', '2027-01-30')"]
+  32: mã sáu ba tám năm hai chín chừ đóng thầu ngày hăm lăm tháng một chớ không phải ba mươi tháng mười hai nữa mô
+     cần ["('gia_han', 'IB2600638529', '2027-01-25')"]
+     ra  []
+  34: xe tải mới vá lốp xong chạy được rồi, riêng máy đào thì gãy khung gầm phải bỏ, à trường Văn Thành họ cho nộp thầu tới mười sáu tháng một mới đóng đấy
+     cần ["('gia_han', 'IB2600638532', '2027-01-16')", "('may_hong', None, None)"]
+     ra  ["('gia_han', 'IB2600638532', '2027-01-16')"]

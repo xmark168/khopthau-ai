@@ -1,0 +1,46 @@
+bắt           Bảo lãnh 110 ngày | LLM một lượt: bắt
+bắt           Bảo lãnh thiếu 2 ngày | LLM một lượt: bắt
+bắt           Bảo lãnh tính từ ngày cũ | LLM một lượt: SÓT
+bắt           Bảo lãnh thiếu đúng 1 ngày | LLM một lượt: bắt
+bắt           120 ngày nhưng ngày cuối sai | LLM một lượt: SÓT
+bắt           Số tiền thiếu 1 triệu | LLM một lượt: bắt
+bắt           Số tiền thiếu một số 0 | LLM một lượt: bắt
+bắt           Số và chữ lệch | LLM một lượt: SÓT
+bắt           Chữ kiểu “hai tỷ, năm triệu” | LLM một lượt: bắt
+bắt           Sai chủ đầu tư | LLM một lượt: bắt
+bắt           Dùng lại thư của gói khác | LLM một lượt: bắt
+bắt           Ký trước ngày phát hành | LLM một lượt: SÓT
+bắt           Sai tên nhà thầu | LLM một lượt: SÓT
+bắt           Điều kiện: chờ phán quyết | LLM một lượt: bắt
+chuyển người  Điều kiện: cần nhà thầu xác nhận | LLM một lượt: SÓT
+bắt           Đơn chỉ 60 ngày | LLM một lượt: bắt
+bắt           Giá số và chữ lệch | LLM một lượt: bắt
+bắt           Tiến độ vượt | LLM một lượt: bắt
+bắt           Tín dụng thiếu | LLM một lượt: bắt
+bắt           Tín dụng hết hạn sớm | LLM một lượt: SÓT
+bắt           Doanh thu chỉ một năm đủ | LLM một lượt: bắt
+bắt           Hợp đồng quá cũ | LLM một lượt: bắt
+bắt           Hợp đồng thiếu giá trị | LLM một lượt: bắt
+bắt           Chứng nhận PCCC hết hạn | LLM một lượt: bắt
+bắt           Bảo lãnh bắt đầu sau đóng thầu | LLM một lượt: bắt
+bắt           Cam kết tín dụng cho công ty khác | LLM một lượt: bắt
+bắt           Thiếu một ô tô tự đổ | LLM một lượt: SÓT
+bắt           Hợp đồng PCCC quá nhỏ | LLM một lượt: SÓT
+bắt           Cán bộ PCCC thiếu kinh nghiệm | LLM một lượt: bắt
+bắt           Đăng kiểm ô tô hết hạn | LLM một lượt: SÓT
+sạch          Bộ chuẩn A  | LLM một lượt: sạch
+sạch          Bộ chuẩn B  | LLM một lượt: sạch
+sạch          Bộ chuẩn C  | LLM một lượt: báo nhầm td_tien
+sạch          Bảo lãnh dài hơn yêu cầu  | LLM một lượt: sạch
+sạch          Bảo lãnh tính từ ngày ký  | LLM một lượt: báo nhầm bl_chu, td_ten
+sạch          Số tiền cao hơn  | LLM một lượt: báo nhầm bl_han, bl_ma, bl_ten, bl_tien, cht, dao, don_ma, don_th, dt, hd_pccc, hd_xong, oto, pccc, td_den, td_ten, td_tien
+sạch          Viết “ngàn”, “lẻ”  | LLM một lượt: sạch
+sạch          Tên viết thường  | LLM một lượt: sạch
+sạch          Tên chủ đầu tư viết hoa  | LLM một lượt: sạch
+sạch          Ít năm nhưng đủ hợp đồng  | LLM một lượt: báo nhầm bl_cdt, bl_chu, bl_dk, bl_han, bl_ky, bl_ma, bl_ten, bl_tien, cht, dao, don_chu, don_hl, don_ma, don_th, dt, hd_pccc, hd_tien, hd_xong, oto, pccc, pccc_nam, td_den, td_ma, td_ten, td_tien, ts
+sạch          Hợp đồng cấp II  | LLM một lượt: sạch
+sạch          Hạn chứng nhận đúng ngày đóng thầu  | LLM một lượt: sạch
+
+30 lỗi cài sẵn: máy chặn 29, chuyển người 1, lọt 0. 12 bộ đúng: báo nhầm 0.
+LLM một lượt: bắt 20/30, báo nhầm 4/12.
+Mô hình đọc: vnptai-hackathon-2026/v-flash. Gọi lại vì sai khuôn: {'khop': 0, 'mot': 18}.
