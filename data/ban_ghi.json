@@ -1,11 +1,11 @@
 {
-"aee34bbf1c9adf53d82b": {
+"14abcdeddba95fdb12fe": {
 "viec": "tin",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 11.3,
 "ra": "{\"truong\":[{\"khoa\":\"nghi_viec\",\"gia_tri\":\"x\",\"trich_dan\":\"anh Mẫu xin nghỉ từ mai\"},{\"khoa\":\"may_hong\",\"gia_tri\":\"x\",\"trich_dan\":\"máy đào cháy động cơ rồi\"}],\"khac\":[]}"
 },
-"b2e7bf7c0ce0734beed0": {
+"c6120ee1f53ee25e6f13": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 0.8,
@@ -23,187 +23,187 @@
 "giay": 1.8,
 "ra": "DỮ LIỆU GIẢ LẬP - KHÔNG CÓ GIÁ TRỊ PHÁP LÝ\nTHƯ BẢO LÃNH DỰ THẦU\nBên bảo lãnh: NGÂN HÀNG GIẢ LẬP - CHI NHÁNH THỬ NGHIỆM.\nBên thụ hưởng: BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ YÊN THÀNH.\nBên được bảo lãnh: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\nMã TBMT: IB2600638532. Ngày phát hành: 23/12/2026.\nSố tiền bảo lãnh: 140.000.000 đồng (Bằng chữ: một trăm bốn mươi triệu đồng).\nBảo lãnh có hiệu lực trong 110 ngày kể từ ngày 31/12/2026, đến hết ngày 19/04/2027.\nĐiều kiện thanh toán: Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư."
 },
-"80ceb920ec720bf9d14f": {
+"f7eddd9095c9eb0920a1": {
 "viec": "nghi",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 8.3,
 "ra": "{\"truong\":[{\"khoa\":\"nghi\",\"gia_tri\":\"Thiếu máy lu bánh thép ≥ 9T (số lượng 1) trong danh mục thiết bị thi công chủ yếu.\",\"trich_dan\":\"Bảng số 03: STT 3 – Máy lu bánh thép ≥ 9T, Số lượng tối thiểu cần có: 1\"},{\"khoa\":\"nghi\",\"gia_tri\":\"Thiếu máy trộn bê tông dung tích 250 lít (số lượng 2) trong danh mục thiết bị.\",\"trich_dan\":\"Bảng số 03: STT 4 – Máy trộn bê tông - dung tích 250 lít, Số lượng tối thiểu cần có: 2\"}],\"khac\":[]}"
 },
-"13df711aa319bf11e371": {
+"4745b8b25f6f49b09b4e": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 2.7,
 "ra": "{\"truong\":[{\"khoa\":\"ma\",\"gia_tri\":\"IB2600633589\",\"trich_dan\":\"Mã TBMT: IB2600633589\"},{\"khoa\":\"cdt\",\"gia_tri\":\"Uỷ ban nhân dân xã Quý Lương\",\"trich_dan\":\"Chủ đầu tư: Uỷ ban nhân dân xã Quý Lương\"},{\"khoa\":\"phat_hanh\",\"gia_tri\":\"13/12/2026\",\"trich_dan\":\"Ngày đăng tải: 13/12/2026 10:04\"},{\"khoa\":\"dong\",\"gia_tri\":\"23/12/2026\",\"trich_dan\":\"Thời điểm đóng thầu 23/12/2026 10:00\"},{\"khoa\":\"th\",\"gia_tri\":\"270\",\"trich_dan\":\"Thời gian thực hiện gói thầu 270 ngày\"},{\"khoa\":\"hl\",\"gia_tri\":\"120\",\"trich_dan\":\"Hiệu lực hồ sơ dự thầu 120 ngày\"},{\"khoa\":\"bl_tien\",\"gia_tri\":\"83.000.000\",\"trich_dan\":\"Số tiền bảo đảm dự thầu 83.000.000 VND\"},{\"khoa\":\"dt\",\"gia_tri\":\"7.775.584.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm ... của nhà thầu có giá trị tối thiểu là 7.775.584.000 VND\"},{\"khoa\":\"td_tien\",\"gia_tri\":\"1.679.600.000\",\"trich_dan\":\"với giá trị là 1.679.600.000 (8) VND\"},{\"khoa\":\"td_den\",\"gia_tri\":\"31/10/2027\",\"trich_dan\":\"có hiệu lực đến ngày 31/10/2027\"},{\"khoa\":\"hd_tien\",\"gia_tri\":\"2.799.210.000\",\"trich_dan\":\"có giá trị là (V) 2.799.210.000 VND\"},{\"khoa\":\"hd_tu\",\"gia_tri\":\"01/01/2023\",\"trich_dan\":\"Từ ngày 01 tháng 01 năm 2023\"},{\"khoa\":\"cht_nam\",\"gia_tri\":\"3\",\"trich_dan\":\"Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"cht_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"gau\",\"gia_tri\":\"0,80\",\"trich_dan\":\"Máy đào ≥ 0,80 m3\"},{\"khoa\":\"gau_sl\",\"gia_tri\":\"2\",\"trich_dan\":\"Máy đào ≥ 0,80 m3 (Kèm theo tài liệu chứng minh công suất thiết bị theo yêu cầu) 2\"},{\"khoa\":\"tai\",\"gia_tri\":\"5\",\"trich_dan\":\"Ô tô tự đổ ≥ 5 T\"},{\"khoa\":\"tai_sl\",\"gia_tri\":\"2\",\"trich_dan\":\"Ô tô tự đổ ≥ 5 T 2\"}],\"khac\":[]}"
 },
-"ae87e6a15d127d2eb769": {
+"ec78a055ebae781849ef": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 0.8,
 "ra": "{\"truong\":[{\"khoa\":\"dt\",\"gia_tri\":\"7.775.584.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (5) năm tài chính gần nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 7.775.584.000 VND\"}],\"khac\":[]}"
 },
-"6471790db88ed0175262": {
+"f3702d2844f0a3156ba9": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 3.6,
 "ra": "{\"truong\":[{\"khoa\":\"ma\",\"gia_tri\":\"IB2600632364\",\"trich_dan\":\"Mã TBMT: IB2600632364\"},{\"khoa\":\"cdt\",\"gia_tri\":\"Sở Giáo dục và Đào tạo tỉnh Gia Lai\",\"trich_dan\":\"Chủ đầu tư: Sở Giáo dục và Đào tạo tỉnh Gia Lai\"},{\"khoa\":\"phat_hanh\",\"gia_tri\":\"09/12/2026\",\"trich_dan\":\"Ngày đăng tải: 09/12/2026\"},{\"khoa\":\"dong\",\"gia_tri\":\"27/12/2026\",\"trich_dan\":\"Thời điểm đóng thầu 27/12/2026 09:00\"},{\"khoa\":\"th\",\"gia_tri\":\"240\",\"trich_dan\":\"Thời gian thực hiện gói thầu 240 ngày\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"E-CDNT 17.1 Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày\"},{\"khoa\":\"bl_tien\",\"gia_tri\":\"308.000.000\",\"trich_dan\":\"Giá trị bảo đảm dự thầu: 308.000.000 VND\"},{\"khoa\":\"bl_ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.\"},{\"khoa\":\"dt\",\"gia_tri\":\"27.932.459.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm... tối thiểu là 27.932.459.000 VND\"},{\"khoa\":\"td_tien\",\"gia_tri\":\"6.145.141.000\",\"trich_dan\":\"Giá trị tối thiểu: 6.145.141.000 VND\"},{\"khoa\":\"td_den\",\"gia_tri\":\"31/10/2027\",\"trich_dan\":\"có hiệu lực đến ngày 31/10/2027\"},{\"khoa\":\"hd_tien\",\"gia_tri\":\"9.409.944.500\",\"trich_dan\":\"có giá trị là: V1 (13) 9.409.944.500 VND\"},{\"khoa\":\"hd_pccc\",\"gia_tri\":\"251.943.500\",\"trich_dan\":\"có giá trị là: V2 251.943.500 (13) VND\"},{\"khoa\":\"hd_tu\",\"gia_tri\":\"01/01/2023\",\"trich_dan\":\"Từ ngày 01 tháng 01 năm 2023 (10) đến thời điểm đóng thầu\"},{\"khoa\":\"cht_nam\",\"gia_tri\":\"3\",\"trich_dan\":\"1 Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"ght_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"1 Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"gau\",\"gia_tri\":\"0.3\",\"trich_dan\":\"Máy đào >=0,3 m3 (chiếc)\"},{\"khoa\":\"tai\",\"gia_tri\":\"4.5\",\"trich_dan\":\"Ô tô tự đổ >= 4,5 tấn (chiếc)\"},{\"khoa\":\"gau_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"1 Máy đào >=0,3 m3 (chiếc)\"},{\"khoa\":\"tai_sl\",\"gia_tri\":\"2\",\"trich_dan\":\"2 Ô tô tự đổ >= 4,5 tấn (chiếc)\"}],\"khac\":[]}"
 },
-"6fe58fa6d764d1d77599": {
+"d7c6912a328a40901173": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 3.2,
 "ra": "{\"truong\":[{\"khoa\":\"ma\",\"gia_tri\":\"IB2600638529\",\"trich_dan\":\"Mã TBMT: IB2600638529\"},{\"khoa\":\"cdt\",\"gia_tri\":\"Ủy ban nhân dân xã Quang Hưng\",\"trich_dan\":\"Chủ đầu tư: Ủy ban nhân dân xã Quang Hưng\"},{\"khoa\":\"phat_hanh\",\"gia_tri\":\"21/12/2026\",\"trich_dan\":\"Ngày đăng tải: 21/12/2026 14:55\"},{\"khoa\":\"dong\",\"gia_tri\":\"30/12/2026\",\"trich_dan\":\"Thời điểm đóng thầu\\n30/12/2026 09:30\"},{\"khoa\":\"th\",\"gia_tri\":\"300\",\"trich_dan\":\"Thời gian thực hiện gói thầu\\n300 ngày\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực hồ sơ dự thầu\\n90 ngày\"},{\"khoa\":\"bl_tien\",\"gia_tri\":\"113.000.000\",\"trich_dan\":\"Số tiền bảo đảm dự thầu\\n113.000.000 VND\"},{\"khoa\":\"bl_ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.\"},{\"khoa\":\"dt\",\"gia_tri\":\"15.408.000.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm ... có giá trị tối thiểu là 15.408.000.000 VND\"},{\"khoa\":\"td_tien\",\"gia_tri\":\"3.390.000.000\",\"trich_dan\":\"Giá trị tối thiểu: 3.390.000.000 VND\"},{\"khoa\":\"td_den\",\"gia_tri\":\"31/12/2027\",\"trich_dan\":\"hoặc có hiệu lực đến ngày 31/12/2027\"},{\"khoa\":\"hd_tien\",\"gia_tri\":\"5.649.200.000\",\"trich_dan\":\"có giá trị là (V): 5.649.200.000 (13) VND\"},{\"khoa\":\"cht_nam\",\"gia_tri\":\"3\",\"trich_dan\":\"Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"gau\",\"gia_tri\":\"0.5\",\"trich_dan\":\"11 Máy đào ≥ 0,5m3\"},{\"khoa\":\"tai\",\"gia_tri\":\"5.0\",\"trich_dan\":\"10 Ô tô tự đổ trọng tải ≥ 5,0 T\"},{\"khoa\":\"gau_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"11 Máy đào ≥ 0,5m3 1\"},{\"khoa\":\"tai_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"10 Ô tô tự đổ trọng tải ≥ 5,0 T 1\"}],\"khac\":[\"hi_luc_hsd: 90 ngày\",\"pccc_nam: 2 năm (cho cán bộ PCCC)\",\"td_hl: 300 ngày kể từ ngày hợp đồng có hiệu lực\",\"hd_pccc: không có trong dữ liệu\",\"cht_hd: 1 hợp đồng\"]}"
 },
-"d4ec8b0a9e582f7996ae": {
+"a02c67731b2747ace04d": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 2.7,
 "ra": "{\"truong\":[{\"khoa\":\"ma\",\"gia_tri\":\"IB2600638532\",\"trich_dan\":\"Mã TBMT: IB2600638532\"},{\"khoa\":\"cdt\",\"gia_tri\":\"BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ YÊN THÀNH\",\"trich_dan\":\"Chủ đầu tư: BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ YÊN THÀNH\"},{\"khoa\":\"phat_hanh\",\"gia_tri\":\"22/12/2026\",\"trich_dan\":\"Ngày đăng tải: 22/12/2026 17:00\"},{\"khoa\":\"dong\",\"gia_tri\":\"31/12/2026\",\"trich_dan\":\"Thời điểm đóng thầu: 31/12/2026 08:30\"},{\"khoa\":\"th\",\"gia_tri\":\"270\",\"trich_dan\":\"Thời gian thực hiện gói thầu: 270 ngày\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực hồ sơ dự thầu: 90 ngày\"},{\"khoa\":\"bl_tien\",\"gia_tri\":\"140.000.000\",\"trich_dan\":\"Số tiền bảo đảm dự thầu: 140.000.000 VND\"},{\"khoa\":\"bl_ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày\"},{\"khoa\":\"dt\",\"gia_tri\":\"19.051.987.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm ... có giá trị tối thiểu là 19.051.987.000 VND\"},{\"khoa\":\"td_tien\",\"gia_tri\":\"4.191.438.000\",\"trich_dan\":\"cam kết cung cấp tín dụng ... giá trị là 4.191.438.000 (8) VND\"},{\"khoa\":\"td_den\",\"gia_tri\":\"30/10/2027\",\"trich_dan\":\"có hiệu lực đến ngày 30/10/2027\"},{\"khoa\":\"hd_tien\",\"gia_tri\":\"6.985.728.000\",\"trich_dan\":\"có giá trị là (V): 6.985.728.000 (13) VND\"},{\"khoa\":\"cht_nam\",\"gia_tri\":\"5\",\"trich_dan\":\"Chỉ huy trưởng công trình ... Tối thiểu 5 năm\"},{\"khoa\":\"gau\",\"gia_tri\":\"0,8\",\"trich_dan\":\"Máy đào - dung tích gầu ≥ 0,8 m3\"},{\"khoa\":\"gau_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"Máy đào - dung tích gầu ≥ 0,8 m3; 1\"}],\"khac\":[]}"
 },
-"da2b92418aa841bc98a3": {
+"fab42c67563cfd5ff346": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 2.3,
 "ra": "{\"truong\":[{\"khoa\":\"cdt\",\"gia_tri\":\"BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ YÊN THÀNH\",\"trich_dan\":\"Bên thụ hưởng: BAN QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG XÃ YÊN THÀNH.\"},{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Bên được bảo lãnh: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638532\",\"trich_dan\":\"Mã TBMT: IB2600638532.\"},{\"khoa\":\"ky\",\"gia_tri\":\"23/12/2026\",\"trich_dan\":\"Ngày phát hành: 23/12/2026.\"},{\"khoa\":\"tien\",\"gia_tri\":\"140.000.000\",\"trich_dan\":\"Số tiền bảo lãnh: 140.000.000 đồng\"},{\"khoa\":\"chu\",\"gia_tri\":\"một trăm bốn mươi triệu đồng\",\"trich_dan\":\"(Bằng chữ: một trăm bốn mươi triệu đồng).\"},{\"khoa\":\"ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"Bảo lãnh có hiệu lực trong 120 ngày\"},{\"khoa\":\"tu\",\"gia_tri\":\"31/12/2026\",\"trich_dan\":\"kể từ ngày 31/12/2026\"},{\"khoa\":\"den\",\"gia_tri\":\"29/04/2027\",\"trich_dan\":\"đến hết ngày 29/04/2027.\"},{\"khoa\":\"dk\",\"gia_tri\":\"Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\",\"trich_dan\":\"Điều kiện thanh toán: Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\"}],\"khac\":[]}"
 },
-"67733dcd3ab6adc5ba50": {
+"e483686b7f733e4bf695": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.0,
 "ra": "{\"truong\":[{\"khoa\":\"dt\",\"gia_tri\":\"27932459000\",\"trich_dan\":\"27.932.459.000 VND\"},{\"khoa\":\"cht_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"tối thiểu 1 hợp đồng\"}],\"khac\":[]}"
 },
-"de4785af6de3d7958cbd": {
+"da6ea55813d9bfb43f1b": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 2.9,
 "ra": "{\"truong\":[{\"khoa\":\"dt\",\"gia_tri\":\"15.408.000.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (5) năm tài chính gần nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 15.408.000.000 VND (6)\"},{\"khoa\":\"hd_tu\",\"gia_tri\":\"01/01/2023\",\"trich_dan\":\"Từ ngày 01 tháng 01 năm 2023 (10) đến thời điểm đóng thầu, nhà thầu đã hoàn thành toàn bộ hoặc hoàn thành phần lớn (11)\"},{\"khoa\":\"cht_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"Tối thiểu 3 năm hoặc tối thiểu 1 hợp đồng - Trình độ chuyên môn: Tốt nghiệp chuyên ngành dân dụng... - Đã từng phụ trách và hoàn thành ở vị trí như yêu cầu ít nhất 01 công trình dân dụng cấp III trở lên\"},{\"khoa\":\"pccc\",\"gia_tri\":\"\",\"trich_dan\":\"Bỏ trống vì yêu cầu chứng nhận PCCC là 'Có chứng nhận bồi dưỡng kiến thức về PCCC' thuộc điều kiện kinh nghiệm/chứng chỉ, không phải một câu lệnh riêng biệt như mẫu 'bắt buộc cung cấp giấy chứng nhận PCCC'. Tuy nhiên, để an toàn và đúng ý 'bỏ trống nếu không có', ta xem xét kỹ: Văn bản ghi 'Có chứng nhận bồi dưỡng kiến thức về PCCC theo quy định'. Đây là yêu cầu. Nhưng khóa pccc là 'Câu yêu cầu chứng nhận PCCC của nhân sự'. Nội dung trong văn bản là điều kiện về chứng chỉ. Nếu không có câu lệnh cụ thể kiểu 'Nhà thầu phải...', thì bỏ. Ở đây là điều kiện ứng tuyển. Tuy nhiên, để chính xác nhất theo định dạng JSON, nếu không tìm thấy câu mệnh lệnh rõ ràng về 'chứng nhận PCCC' (mà chỉ là điều kiện kinh nghiệm), ta để trống hoặc lấy đoạn liên quan. Đề bài nói 'bỏ trống nếu không có'. Văn bản liệt kê là điều kiện của nhân sự. Ta sẽ bỏ trống vì nó nằm trong phần mô tả kinh nghiệm/chứng chỉ, không phải một yêu cầu độc lập về chứng nhận PCCC kiểu 'phải nộp chứng nhận'. \\nSửa lại: Văn bản ghi rõ 'Có chứng nhận bồi dưỡng kiến thức về PCCC'. Đây là yêu cầu. Nhưng khóa là 'Câu yêu cầu'. Đoạn văn bản là liệt kê yêu cầu. Ta sẽ để trống để an toàn vì không có câu mệnh lệnh riêng, hoặc nếu bắt buộc phải có giá trị thì dùng đoạn đó. Tuy nhiên, hướng dẫn là 'bỏ trống nếu không có'. Ta coi như không có câu yêu cầu độc lập.\"},{\"khoa\":\"pccc_nam\",\"gia_tri\":\"2\",\"trich_dan\":\"2 Cán bộ phụ trách thi công, lắp đặt PCCC 1 Tối thiểu 2 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"pccc_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"Tối thiểu 2 năm hoặc tối thiểu 1 hợp đồng ... Đã từng phụ trách và hoàn thành ở vị trí như yêu cầu ít nhất 01 công trình hoặc 1 hạng mục\"}],\"khac\":[]}"
 },
-"dcbdb8f498495215e7e8": {
+"67e102e0ecfd39891697": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.8,
 "ra": "{\"truong\":[{\"khoa\":\"dong\",\"gia_tri\":\"31/12/2026\",\"trich_dan\":\"Thời điểm đóng thầu\\n31/12/2026 08:30\"},{\"khoa\":\"th\",\"gia_tri\":\"270\",\"trich_dan\":\"Thời gian thực hiện gói thầu\\n270 ngày\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực hồ sơ dự thầu\\n90 ngày\"},{\"khoa\":\"bl_tien\",\"gia_tri\":\"140.000.000\",\"trich_dan\":\"Số tiền bảo đảm dự thầu\\n140.000.000 VND\"},{\"khoa\":\"dt\",\"gia_tri\":\"19.051.987.000\",\"trich_dan\":\"Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (5) năm tài chính gần nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 19.051.987.000 VND\"},{\"khoa\":\"td_tien\",\"gia_tri\":\"4.191.438.000\",\"trich_dan\":\"Giá trị tối thiểu: 4.191.438.000 VND\"},{\"khoa\":\"cht_nam\",\"gia_tri\":\"5\",\"trich_dan\":\"Chỉ huy trưởng công trình\\n1\\nTối thiểu 5 năm\"},{\"khoa\":\"cht_hd\",\"gia_tri\":\"1\",\"trich_dan\":\"Tối thiểu 5 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"tai\",\"gia_tri\":\"7\",\"trich_dan\":\"Ô tô tải tự đổ\\n≥ 7T\"},{\"khoa\":\"tai_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"Ô tô tải tự đổ\\n≥ 7T\\n1\"}],\"khac\":[]}"
 },
-"e5b13a148ddcaf0b2d11": {
+"9cb0ba0a49c2c1a5d503": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.1,
 "ra": "{\"truong\":[{\"khoa\":\"kh\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Khách hàng: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638532\",\"trich_dan\":\"Mã TBMT: IB2600638532\"},{\"khoa\":\"tien\",\"gia_tri\":\"4.300.000.000 đồng\",\"trich_dan\":\"Hạn mức cam kết: 4.300.000.000 đồng\"},{\"khoa\":\"den\",\"gia_tri\":\"31/12/2027\",\"trich_dan\":\"Cam kết có hiệu lực đến ngày 31/12/2027\"}],\"khac\":[]}"
 },
-"c2886442d5b179849399": {
+"6a66837c75ef27ab4a28": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.3,
 "ra": "{\"truong\":[{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Nhà thầu: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638532\",\"trich_dan\":\"Mã TBMT: IB2600638532.\"},{\"khoa\":\"gia\",\"gia_tri\":\"13780500000\",\"trich_dan\":\"Giá dự thầu: 13.780.500.000\"},{\"khoa\":\"chu\",\"gia_tri\":\"mười ba tỷ bảy trăm tám mươi triệu năm trăm nghìn đồng\",\"trich_dan\":\"(Bằng chữ: mười ba tỷ bảy trăm tám mươi triệu năm trăm nghìn đồng).\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực E­HSDT: 90 ngày\"},{\"khoa\":\"th\",\"gia_tri\":\"265\",\"trich_dan\":\"Thời gian thực hiện gói thầu: 265 ngày.\"}],\"khac\":[]}"
 },
-"473147d2fec7c6a50298": {
+"d2864b95bbb3a2fa7628": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 2.7,
 "ra": "{\"truong\":[{\"khoa\":\"cdt\",\"gia_tri\":\"Ủy ban nhân dân xã Quang Hưng\",\"trich_dan\":\"Bên thụ hưởng: Ủy ban nhân dân xã Quang Hưng.\"},{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Bên được bảo lãnh: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638529\",\"trich_dan\":\"Mã TBMT: IB2600638529.\"},{\"khoa\":\"ky\",\"gia_tri\":\"23/12/2026\",\"trich_dan\":\"Ngày phát hành: 23/12/2026.\"},{\"khoa\":\"tien\",\"gia_tri\":\"113.000.000\",\"trich_dan\":\"Số tiền bảo lãnh: 113.000.000 đồng\"},{\"khoa\":\"chu\",\"gia_tri\":\"một trăm mười ba triệu đồng\",\"trich_dan\":\"(Bằng chữ: một trăm mười ba triệu đồng).\"},{\"khoa\":\"ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"có hiệu lực trong 120 ngày\"},{\"khoa\":\"tu\",\"gia_tri\":\"30/12/2026\",\"trich_dan\":\"kể từ ngày 30/12/2026\"},{\"khoa\":\"den\",\"gia_tri\":\"28/04/2027\",\"trich_dan\":\"đến hết ngày 28/04/2027.\"},{\"khoa\":\"dk\",\"gia_tri\":\"Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\",\"trich_dan\":\"Điều kiện thanh toán: Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\"}],\"khac\":[]}"
 },
-"709d38aecd3578d82d15": {
+"7f4b3df10ebb4a47a8f2": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.3,
 "ra": "{\"truong\":[{\"khoa\":\"kh\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Khách hàng: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638529\",\"trich_dan\":\"Mã TBMT: IB2600638529.\"},{\"khoa\":\"tien\",\"gia_tri\":\"3.500.000.000 đồng\",\"trich_dan\":\"Hạn mức cam kết: 3.500.000.000 đồng.\"},{\"khoa\":\"den\",\"gia_tri\":\"31/01/2028\",\"trich_dan\":\"Cam kết có hiệu lực đến ngày 31/01/2028.\"}],\"khac\":[]}"
 },
-"2b1076cbc9add0176240": {
+"d7448165fcb78fef0a5a": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.6,
 "ra": "{\"truong\":[{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Nhà thầu: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600638529\",\"trich_dan\":\"Mã TBMT: IB2600638529.\"},{\"khoa\":\"gia\",\"gia_tri\":\"11120300000\",\"trich_dan\":\"Giá dự thầu: 11.120.300.000 đồng\"},{\"khoa\":\"chu\",\"gia_tri\":\"mười một tỷ một trăm hai mươi triệu ba trăm nghìn đồng\",\"trich_dan\":\"Bằng chữ: mười một tỷ một trăm hai mươi triệu ba trăm nghìn đồng\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực E-HSDT: 90 ngày\"},{\"khoa\":\"th\",\"gia_tri\":\"295\",\"trich_dan\":\"Thời gian thực hiện gói thầu: 295 ngày\"}],\"khac\":[]}"
 },
-"ebbf725e6bb27e831224": {
+"5398573dd7bc3fa78457": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 4.5,
 "ra": "{\"truong\":[{\"khoa\":\"cdt\",\"gia_tri\":\"Sở Giáo dục và Đào tạo tỉnh Gia Lai\",\"trich_dan\":\"Bên thụ hưởng: Sở Giáo dục và Đào tạo tỉnh Gia Lai.\"},{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Bên được bảo lãnh: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600632364\",\"trich_dan\":\"Mã TBMT: IB2600632364.\"},{\"khoa\":\"ky\",\"gia_tri\":\"23/12/2026\",\"trich_dan\":\"Ngày phát hành: 23/12/2026.\"},{\"khoa\":\"tien\",\"gia_tri\":\"308.000.000\",\"trich_dan\":\"Số tiền bảo lãnh: 308.000.000\"},{\"khoa\":\"chu\",\"gia_tri\":\"ba trăm linh tám triệu đồng\",\"trich_dan\":\"(Bằng chữ: ba trăm linh tám triệu đồng).\"},{\"khoa\":\"ngay\",\"gia_tri\":\"120\",\"trich_dan\":\"hiệu lực trong 120 ngày\"},{\"khoa\":\"tu\",\"gia_tri\":\"27/12/2026\",\"trich_dan\":\"kể từ ngày 27/12/2026,\"},{\"khoa\":\"den\",\"gia_tri\":\"25/04/2027\",\"trich_dan\":\"đến hết ngày 25/04/2027.\"},{\"khoa\":\"dk\",\"gia_tri\":\"Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\",\"trich_dan\":\"Điều kiện thanh toán: Ngân hàng thanh toán vô điều kiện, không hủy ngang ngay khi nhận được văn bản yêu cầu đầu tiên của Chủ đầu tư.\"}],\"khac\":[]}"
 },
-"0e89c99ce1d4fa667611": {
+"81bd4cd5855c4ca1bd6a": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.5,
 "ra": "{\"truong\":[{\"khoa\":\"kh\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT\",\"trich_dan\":\"Khách hàng: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600632364\",\"trich_dan\":\"Mã TBMT: IB2600632364.\"},{\"khoa\":\"tien\",\"gia_tri\":\"6.200.000.000 đồng\",\"trich_dan\":\"Hạn mức cam kết: 6.200.000.000 đồng.\"},{\"khoa\":\"den\",\"gia_tri\":\"31/12/2027\",\"trich_dan\":\"Cam kết có hiệu lực đến ngày 31/12/2027.\"}],\"khac\":[]}"
 },
-"04280e1f4ad4b13a2a3f": {
+"e0187934073a4fac1fc6": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.3,
 "ra": "{\"truong\":[{\"khoa\":\"ten_nt\",\"gia_tri\":\"CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\",\"trich_dan\":\"Nhà thầu: CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT.\"},{\"khoa\":\"goi\",\"gia_tri\":\"IB2600632364\",\"trich_dan\":\"Mã TBMT: IB2600632364.\"},{\"khoa\":\"gia\",\"gia_tri\":\"20.150.000.000\",\"trich_dan\":\"Giá dự thầu: 20.150.000.000 đồng\"},{\"khoa\":\"chu\",\"gia_tri\":\"hai mươi tỷ một trăm năm mươi triệu đồng\",\"trich_dan\":\"(Bằng chữ: hai mươi tỷ một trăm năm mươi triệu đồng)\"},{\"khoa\":\"hl\",\"gia_tri\":\"90\",\"trich_dan\":\"Hiệu lực E-HSDT: 90 ngày\"},{\"khoa\":\"th\",\"gia_tri\":\"235\",\"trich_dan\":\"Thời gian thực hiện gói thầu: 235 ngày.\"}],\"khac\":[]}"
 },
-"31d5b7c63ce541327e24": {
+"75d0414d9b3c7fa2bd5a": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.1,
 "ra": "{\"truong\":[{\"khoa\":\"ten\",\"gia_tri\":\"Trần Văn Mẫu\",\"trich_dan\":\"Họ và tên: Trần Văn Mẫu.\"},{\"khoa\":\"tt\",\"gia_tri\":\"đang làm việc\",\"trich_dan\":\"Tình trạng lao động: đang làm việc.\"},{\"khoa\":\"nam\",\"gia_tri\":\"9 năm\",\"trich_dan\":\"Số năm kinh nghiệm tương tự: 9 năm.\"},{\"khoa\":\"hd\",\"gia_tri\":\"3 hợp đồng\",\"trich_dan\":\"Số hợp đồng tương tự đã tham gia: 3 hợp đồng.\"}],\"khac\":[]}"
 },
-"121b3ef3a9b9ac8b33f6": {
+"c4df4943fa552c9e804a": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.4,
 "ra": "{\"truong\":[{\"khoa\":\"ten\",\"gia_tri\":\"Phạm Văn Mẫu\",\"trich_dan\":\"Họ và tên: Phạm Văn Mẫu.\"},{\"khoa\":\"tt\",\"gia_tri\":\"đang làm việc\",\"trich_dan\":\"Tình trạng lao động: đang làm việc.\"},{\"khoa\":\"nam\",\"gia_tri\":\"4\",\"trich_dan\":\"Số năm kinh nghiệm tương tự: 4 năm.\"},{\"khoa\":\"hd\",\"gia_tri\":\"2\",\"trich_dan\":\"Số hợp đồng tương tự đã tham gia: 2 hợp đồng.\"},{\"khoa\":\"den\",\"gia_tri\":\"05/01/2027\",\"trich_dan\":\"Chứng nhận bồi dưỡng kiến thức PCCC có hiệu lực đến ngày 05/01/2027.\"}],\"khac\":[]}"
 },
-"c15890f704431ffb4bf4": {
+"829522d28f3c7024d6ca": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.6,
 "ra": "{\"truong\":[{\"khoa\":\"dt2023\",\"gia_tri\":\"27400000000\",\"trich_dan\":\"Doanh thu năm 2023: 27.400.000.000 đồng.\"},{\"khoa\":\"dt2024\",\"gia_tri\":\"29100000000\",\"trich_dan\":\"Doanh thu năm 2024: 29.100.000.000 đồng.\"},{\"khoa\":\"dt2025\",\"gia_tri\":\"31600000000\",\"trich_dan\":\"Doanh thu năm 2025: 31.600.000.000 đồng.\"},{\"khoa\":\"ts\",\"gia_tri\":\"18250000000\",\"trich_dan\":\"Giá trị tài sản ròng năm 2025: 18.250.000.000 đồng.\"}],\"khac\":[]}"
 },
-"d494c7e855ef021c594a": {
+"355c142002333b5389de": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.2,
 "ra": "{\"truong\":[{\"khoa\":\"pccc\",\"gia_tri\":\"310.000.000\",\"trich_dan\":\"phần phòng cháy chữa cháy: 310.000.000 đồng\"},{\"khoa\":\"cap\",\"gia_tri\":\"III\",\"trich_dan\":\"Cấp công trình: cấp III\"},{\"khoa\":\"tien\",\"gia_tri\":\"9.860.000.000\",\"trich_dan\":\"Giá trị hoàn thành: 9.860.000.000 đồng\"},{\"khoa\":\"xong\",\"gia_tri\":\"15/08/2024\",\"trich_dan\":\"Ngày nghiệm thu hoàn thành: 15/08/2024\"}],\"khac\":[]}"
 },
-"5d7e960c75d71fb7bb99": {
+"56e77be968397c6cd052": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 1.3,
 "ra": "{\"truong\":[{\"khoa\":\"gau_sl\",\"gia_tri\":\"1\",\"trich_dan\":\"Số lượng máy đào: 1 chiếc\"},{\"khoa\":\"tai_sl\",\"gia_tri\":\"2\",\"trich_dan\":\"Số lượng ô tô tự đổ: 2 chiếc\"},{\"khoa\":\"gau\",\"gia_tri\":\"0,8\",\"trich_dan\":\"Máy đào, dung tích gầu 0,8 m3\"},{\"khoa\":\"dao_den\",\"gia_tri\":\"03/01/2027\",\"trich_dan\":\"Kiểm định máy đào đến ngày 03/01/2027\"},{\"khoa\":\"tai\",\"gia_tri\":\"7\",\"trich_dan\":\"Ô tô tự đổ, tải trọng 7 tấn\"},{\"khoa\":\"tai_den\",\"gia_tri\":\"30/06/2027\",\"trich_dan\":\"Đăng kiểm ô tô đến ngày 30/06/2027\"}],\"khac\":[]}"
 },
-"4ba517c807287b90a6f0": {
+"9702e5218980004276ab": {
 "viec": "nghi",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 19.7,
 "ra": "{\"truong\":[{\"khoa\":\"nghi\",\"gia_tri\":\"Thiếu hoàn toàn hồ sơ nhân sự 'Cán bộ kỹ thuật phụ trách thi công xây dựng' – bắt buộc 1 người, không có lý lịch hay bằng cấp.\",\"trich_dan\":\"Bảng số 02. Yêu cầu về nhân sự chủ chốt... 2 Cán bộ kỹ thuật phụ trách thi công xây dựng 1 Tối thiểu 2 năm hoặc tối thiểu 1 hợp đồng\"},{\"khoa\":\"nghi\",\"gia_tri\":\"Hồ sơ chỉ nêu Máy đào và Ô tô tự đổ; thiếu 8 loại máy còn lại (đầm dùi, hàn điện, trộn vữa, trộn bê tông, đầm cóc, cắt gạch, cắt uốn, khoan bê tông).\",\"trich_dan\":\"2 Máy đầm dùi, công suất ≥ 1,5 kW 1 / 3 Máy hàn điện, công suất ≥ 23kW 1 / 4 Máy trộn vữa dung tích ≥ 150 lít 2 / 5 Máy trộn bê tông dung tích ≥ 250 lít 2 / 6 Máy đầm cóc≥ 70kg 1 / 7 Máy cắt gạch, đá ≥ 1,7 kW 1 / 8 Máy cắt uốn ≥ 5kW 1 / 9 Máy khoan bê tông ≥ 0,62kW 1\"}],\"khac\":[]}"
 },
-"efdd47fc7d466b5d3a22": {
+"72f29b4ee1985e768ae4": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 0.8,
 "ra": "{\"truong\":[{\"khoa\":\"bl_tien\",\"gia_tri\":\"350000000\",\"trich_dan\":\"Giá trị bảo đảm dự thầu sửa thành 350.000.000 VND\"},{\"khoa\":\"bl_ngay\",\"gia_tri\":\"150\",\"trich_dan\":\"thời gian có hiệu lực của bảo đảm dự thầu sửa thành 150 ngày\"}],\"khac\":[]}"
 },
-"aa38a3bbae8ccb06d4c9": {
+"1e18131fc1416f1f96f7": {
 "viec": "nghi",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 17.3,
 "ra": "{\"truong\":[{\"khoa\":\"Kỹ thuật thi công công trình\",\"gia_tri\":\"Hồ sơ thiếu hoàn toàn nhân sự vị trí Kỹ thuật thi công công trình (STT 2)\",\"trich_dan\":\"Có bằng tốt nghiệp cao đẳng trở lên chuyên ngành xây dựng dân dụng; Đã làm quản lý chất lượng hoặc kỹ thuật thi công trực tiếp 01 công trình dân dụng cấp III\"},{\"khoa\":\"Cán bộ kỹ thuật thi công phần điện\",\"gia_tri\":\"Hồ sơ nộp Cán bộ PCCC, không có vị trí Cán bộ kỹ thuật thi công phần điện (STT 3)\",\"trich_dan\":\"Có bằng tốt nghiệp cao đẳng trở lên chuyên ngành Điện kỹ thuật hoặc điện (Trừ ngành điện tử và điện tử viễn thông); Đã làm kỹ thuật thi công trực tiếp 01 công trình dân dụng cấp III\"},{\"khoa\":\"Máy đầm cóc\",\"gia_tri\":\"Danh mục thiết bị không có Máy đầm cóc, thiếu 02 máy theo yêu cầu\",\"trich_dan\":\"Máy đầm cóc (cái)… 2… Hoạt động tốt, kèm theo hóa đơn, chứng từ để chứng minh sở hữu của nhà thầu\"},{\"khoa\":\"Máy trộn bê tông\",\"gia_tri\":\"Danh mục thiết bị không có Máy trộn bê tông ≥250 lít, thiếu 02 máy\",\"trich_dan\":\"Máy trộn bê tông ≥250 lít (máy)… 2… Hoạt động tốt, kèm theo hóa đơn, chứng từ để chứng minh sở hữu của nhà thầu\"}],\"khac\":[]}"
 },
-"1e4c0a6a35d05037077c": {
+"e81b8f50c978e6e27213": {
 "viec": "doc",
 "mau": "vnptai-hackathon-2026/v-flash",
 "giay": 0.8,
 "ra": "{\"truong\":[{\"khoa\":\"bl_tien\",\"gia_tri\":\"350000000\",\"trich_dan\":\"Giá trị bảo đảm dự thầu sửa thành 350.000.000 VND\"},{\"khoa\":\"bl_ngay\",\"gia_tri\":\"150\",\"trich_dan\":\"thời gian có hiệu lực của bảo đảm dự thầu sửa thành 150 ngày\"}],\"khac\":[]}"
 },
-"37b87ed3269afd4dd930": {
+"3d7fb8dc530d44e982a0": {
 "viec": "soan",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 1.8,
 "ra": "Kính gửi: NGÂN HÀNG GIẢ LẬP - CHI NHÁNH THỬ NGHIỆM\n\nNhà thầu CÔNG TY TNHH XÂY DỰNG MẪU SỐ MỘT kính đề nghị Quý Ngân hàng tiến hành thủ tục sửa đổi nội dung thư bảo lãnh dự thầu đã cấp, nhằm đáp ứng yêu cầu kỹ thuật và điều kiện thực tế của gói thầu đang tham gia.\n\n[SO_LIEU]\n\nKính mong nhận được sự hỗ trợ kịp thời từ Quý Ngân hàng để đảm bảo tiến độ nộp hồ sơ hợp lệ.\n\nTrân trọng cảm ơn."
 },
-"fa920897e85255792aa7": {
+"5b1c30ac2996bf3ed540": {
 "viec": "soan",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 1.7,
 "ra": "Kính gửi Phòng Nhân sự.\n\nCông ty TNHH Xây dựng Mẫu số Một kính đề nghị Quý Phòng xem xét, chấp thuận việc thay đổi nhân sự đảm nhiệm chức danh Chỉ huy trưởng công trường cho dự án đang thi công.\n\n[SO_LIEU]\n\nLý do thay thế là do nhân sự cũ không thể tiếp tục thực hiện nhiệm vụ vì lý do cá nhân. Nhân sự mới dự kiến cử là cán bộ có đủ năng lực, kinh nghiệm và chứng chỉ phù hợp theo yêu cầu của gói thầu.\n\nKính mong nhận được sự phản hồi sớm từ Quý Phòng để nhà thầu kịp thời hoàn thiện hồ sơ, đảm bảo tiến độ thi công.\n\nTrân trọng."
 },
-"a42f819e51907ca85d0f": {
+"1cd38acf73de60b0431a": {
 "viec": "soan",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 3.5,
 "ra": "Căn cứ hiện trạng thiết bị chưa đảm bảo yêu cầu kỹ thuật tại công trình, Công ty TNHH Xây dựng Mẫu số Một kính đề nghị Đội thiết bị xem xét kiểm định lại hoặc thực hiện thay thế thiết bị theo quy định. Việc này nhằm đảm bảo chất lượng và tiến độ thi công của dự án. Kính mong nhận được sự phối hợp và phản hồi sớm từ Quý đơn vị.\n\n[SO_LIEU]"
 },
-"d53ef7d5d0482b8562af": {
+"9a0ec9f5ecb9af1d3293": {
 "viec": "soan",
 "mau": "vnptai-hackathon-2026/v-pro",
 "giay": 5.1,

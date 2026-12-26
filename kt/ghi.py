@@ -10,9 +10,10 @@ class ChuaGhi(LoiAI): pass
 
 def _nd(nd): return nd if isinstance(nd, str) else "[ảnh trang giấy]"
 def khoa(ai, he, nd, viec):
-    """Ảnh thì lấy khóa theo tệp gốc và thứ tự lần đọc, vì mỗi máy vẽ lại trang giấy hơi khác nhau."""
+    """Ảnh thì lấy khóa theo tệp gốc và thứ tự lần đọc, vì mỗi máy vẽ lại trang giấy hơi khác nhau.
+    Font khác nhau thì PDF xuống dòng khác chỗ và dấu gạch nối có thể đọc ra ký tự khác, nên cả hai được quy về một dạng."""
     if viec == "anh": ai.lan = getattr(ai, "lan", 0) + 1; nd = f"{ai.goc}|{ai.lan}"
-    return hashlib.sha256(f"{viec}|{he}|{nd}".encode()).hexdigest()[:20]
+    return hashlib.sha256(" ".join(f"{viec}|{he}|{nd}".replace("\xad", "-").split()).encode()).hexdigest()[:20]
 def vet(viec, mau, giay, nd, ra, ghi): return dict(viec=TEN[viec], mau=mau.split("/")[-1], giay=round(giay, 1), vao=_nd(nd)[-1800:], cat=len(_nd(nd)) > 1800, ra=ra[:3000], ghi=ghi)
 
 class PhatLai(AI):
