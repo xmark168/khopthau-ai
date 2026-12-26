@@ -88,7 +88,7 @@ class Kho:
         nhan = {"dong": "đóng thầu", "bl_tien": "giá trị bảo lãnh", "bl_ngay": "thời hạn bảo lãnh", "dt": "doanh thu"}
         s._doi(f"{G.GOI[m]['ten']}: " + ("đổi " + ", ".join(f"{nhan[t]} thành {s._gt(t, v['v'])}" for t, v in F.items()) if F else "có thông báo sửa đổi") + (f", còn {len(can_doc)} chỗ cần người đọc" if can_doc else "") + ".", doi, truoc)
     @staticmethod
-    def _gt(t, v): return ngay_vn(v) if t == "dong" else tien(v)
+    def _gt(t, v): return ngay_vn(v) if t == "dong" else f"{v} ngày" if t == "bl_ngay" else tien(v) + " đồng"
     def xet_goi(s, text, ai=False):
         """Gói chưa theo dõi: kho hồ sơ sẵn có đáp ứng tới đâu, còn phải xin giấy gì. Không đổi trạng thái 3 gói kia."""
         F, loai, khac = D.doc(text, D.HSMT, s.ai if ai else None); m = F.get("ma", {}).get("v", "gói mới")
@@ -188,7 +188,7 @@ class Kho:
         g = L._goi(hoi); return s.ban_tin(g) if g else "Tôi đang theo dõi: " + ", ".join(G.GOI[m]["ten"] for m in s.goi) + ". Bạn hỏi gói nào?"
     def hoi_bot(s, hoi):
         """Mô phỏng khung chat SmartBot trên trang demo; câu trả lời là của tra_bot thật."""
-        s.bot = dict(hoi=gon(hoi)[:300], tra=s.tra_bot(gon(hoi)[:300])); s.ghi("Trả lời giám đốc từ kết quả kiểm tra hiện có, số liệu do code ghép.")
+        s.bot = dict(hoi=gon(hoi)[:300], tra=s.tra_bot(gon(hoi)[:300])); s.ghi("Trả lời giám đốc từ kết quả kiểm tra hiện có, số liệu do mã nguồn ghép.")
     def doc_tin(s): s.tieng = dict(chu=s.ban_tin(), link=None if s.voice.thieu else s.voice.noi(s.ban_tin()))
     def nghi_viec(s):
         s._thay("cht", f"{s.p['cht']['ten']} nghỉ việc.", tt="đã nghỉ việc")

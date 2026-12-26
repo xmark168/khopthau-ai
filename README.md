@@ -14,23 +14,23 @@ Cần Python 3.12 trở lên. **Không cần khóa hay tài khoản nào.**
 - Linux, macOS: `sh chay.sh`
 - Hoặc tự cài: `pip install -r requirements.txt` rồi `python app.py`
 
-Mở http://127.0.0.1:5178, bấm nút **Demo** ở từng mục. Dưới mục đó hiện bảng **Quá trình xử lý**: AI nhận gì, trả về gì, code soát ra sao, gói nào đổi trạng thái.
+Mở http://127.0.0.1:5178, chọn một dòng trong cột **Demo từng tình huống**. Dòng đó mở ra từng bước: AI nhận gì, trả về gì, mã nguồn soát ra sao, gói nào đổi trạng thái.
 
-## Các nút Demo
+## Các tình huống demo
 
 | Nút | Xem được gì |
 |---|---|
-| Demo gia hạn | Gia hạn 10 ngày làm bảo lãnh thiếu hiệu lực; chỉ soát lại mục liên quan |
-| Demo tin nhắn | V Pro hiểu tin từ công trường, người dùng xác nhận rồi mới áp dụng |
-| Demo giọng nói | Mô phỏng SmartVoice, sau đó xử lý như tin nhắn |
-| Demo sửa đổi | V Flash đọc thông báo sửa E-HSMT, so với luật đọc |
-| Demo bản quét | V Swift đọc ảnh thư bảo lãnh hai lần, phát hiện bảo lãnh chỉ có 110 ngày |
-| Demo soạn thư | V Pro viết lời văn, phần mềm chèn số liệu |
-| Demo phản biện | V Pro tìm yêu cầu bộ luật chưa kiểm; ý không có câu trích thật bị loại |
-| Demo năng lực | Tờ khai thuế khác báo cáo tài chính, các gói liên quan không được duyệt |
-| Demo hỏi đáp | Mô phỏng giám đốc hỏi qua SmartBot |
-| Demo đối chiếu | Đối chiếu một gói thật với kho hồ sơ |
-| Demo: AI đọc 17 văn bản | V Flash đọc lại toàn bộ, so với luật đọc |
+| Chủ đầu tư gia hạn đóng thầu | Gia hạn 10 ngày làm bảo lãnh thiếu hiệu lực; chỉ soát lại mục liên quan |
+| Tin nhắn từ công trường | V Pro hiểu tin từ công trường, người dùng xác nhận rồi mới áp dụng |
+| Tin báo bằng giọng nói | Mô phỏng SmartVoice, sau đó xử lý như tin nhắn |
+| Thông báo sửa hồ sơ mời thầu | V Flash đọc thông báo sửa E-HSMT, so với luật đọc |
+| Đọc bản quét thư bảo lãnh | V Swift đọc ảnh thư bảo lãnh hai lần, phát hiện bảo lãnh chỉ có 110 ngày |
+| Soạn thư gửi ngân hàng | V Pro viết lời văn, phần mềm chèn số liệu |
+| AI phản biện hồ sơ | V Pro tìm yêu cầu bộ luật chưa kiểm; ý không có câu trích thật bị loại |
+| Kiểm chứng năng lực | Tờ khai thuế khác báo cáo tài chính, các gói liên quan không được duyệt |
+| Giám đốc hỏi trạng thái | Mô phỏng giám đốc hỏi qua SmartBot |
+| Cân nhắc một gói mới | Đối chiếu một gói thật với kho hồ sơ |
+| AI đọc lại 17 văn bản | V Flash đọc lại toàn bộ, so với luật đọc |
 
 ### Phần nào chạy thật, phần nào phát lại
 - **Phát lại:** câu trả lời của V Flash, V Pro, V Swift là bản ghi thật ngày 26/12/2026, giữ nguyên văn trong `data/ban_ghi.json`.
