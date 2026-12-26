@@ -3,7 +3,8 @@ import base64, hmac, json, os, sys, time
 from urllib.parse import parse_qs, urlsplit
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from dotenv import load_dotenv
+try: from dotenv import load_dotenv
+except ImportError: load_dotenv = lambda *a: None          # chạy trong trình duyệt
 GOC = Path(__file__).resolve().parent; load_dotenv(GOC / ".env")
 from kt import demo, nang_luc as N
 from kt.ghi import ChuaGhi, PhatLai
@@ -26,6 +27,17 @@ def lam_ghi(viec, d):
     finally: ai.tat = False
     moi = KHO.nk if KHO.nk is not cu else KHO.nk[:len(KHO.nk) - truoc]
     return dict(viec=viec, ten=demo.VIEC[d["viec"]][0] if viec == "demo" else "", ai=ai.vet, code=moi[::-1], lui=lui)
+
+def tra_loi(duong, than=None):
+    """Bản chạy trong trình duyệt (docs/) gọi thẳng vào đây thay cho máy chủ. Trả (mã, chuỗi JSON hoặc bytes PDF)."""
+    ra = lambda ma, x: (ma, json.dumps(x, ensure_ascii=False))
+    if duong == "/api/xem": return ra(200, KHO.xem())
+    if duong == "/vi-du-goi-moi": return 200, (GOC / "data/goi_moi/IB2600633589.txt").read_text("utf8")
+    if duong == "/giay/ho_so_nang_luc": return 200, N.ho_so(N.soat(KHO.F, KHO.C))
+    if duong.startswith("/giay/"): return (200, KHO.pdf[duong[6:]]) if duong[6:] in KHO.pdf else ra(404, {"loi": "Không có."})
+    try: q = lam_ghi(duong.removeprefix("/api/"), json.loads(than or "{}")); return ra(200, KHO.xem() | {"qua": q})
+    except (LoiAI, ValueError) as e: return ra(400, {"loi": str(e)})
+    except (KeyError, TypeError): return ra(400, {"loi": "Thiếu hoặc sai tham số."})
 
 class H(BaseHTTPRequestHandler):
     def tra(s, ma, b, kieu="application/json; charset=utf-8"):

@@ -4,7 +4,10 @@ Trợ lý AI giúp nhà thầu giữ năng lực và khớp nhiều hồ sơ th�
 
 Demo theo dõi 3 gói thầu cùng lúc. Khi một thứ đổi (gia hạn, sửa yêu cầu, người nghỉ việc), hệ thống chỉ ra giấy nào hỏng, gói nào phải chặn nộp.
 
-## Chạy
+## Xem ngay
+**https://xmark168.github.io/khopthau-ai/** — không cần cài gì. Trang tải Python về trình duyệt nên lần đầu chờ khoảng nửa phút; dữ liệu bạn nhập không rời khỏi máy.
+
+## Chạy trên máy
 Cần Python 3.12 trở lên. **Không cần khóa hay tài khoản nào.**
 
 - Windows: chạy `chay.bat`
@@ -37,7 +40,7 @@ Mở http://127.0.0.1:5178, bấm nút **Demo** ở từng mục. Dưới mục 
 
 ## Hồ sơ năng lực
 
-`kt/nang_luc.py`: mỗi điều nhà thầu tự khai được so với nguồn thứ hai (BHXH, tờ khai thuế, hóa đơn, giấy đăng ký thiết bị, chứng chỉ) và canh hạn. Mâu thuẫn thì mọi gói dùng năng lực đó không được xanh và không duyệt qua được. Nút **Xuất hồ sơ đã kiểm chứng** chỉ in điều đã khớp. Giấy chứng minh trong demo là giả lập.
+`kt/nang_luc.py`: mỗi điều nhà thầu tự khai được so với nguồn thứ hai (BHXH, tờ khai thuế, hóa đơn, giấy đăng ký thiết bị, chứng chỉ) và canh hạn. Mâu thuẫn thì mọi gói dùng năng lực đó không được xanh và không duyệt qua được. Người không có trong danh sách BHXH của nhà thầu thì chỉ chuyển "cần xem", vì có thể huy động bằng hợp đồng khác. Nút **Xuất hồ sơ đã kiểm chứng** chỉ in điều đã khớp. Giấy chứng minh trong demo là giả lập.
 
 ## Nối VNPT AI
 **V Flash, V Pro, V Swift đã gọi thật** qua gateway của VNPT (`kt/llm.py`). Các dịch vụ dưới đây đã viết phần nối (`kt/vnpt.py`) nhưng **chưa gọi thật**, mới kiểm với máy chủ giả trong `tests/`.
@@ -97,5 +100,5 @@ Lỗi do đội tự cài theo đúng luật đang có, nên con số chỉ ch�
 - 11 bản quét giả, V Swift: đúng 63/63 trường.
 - Regex đọc giấy nhà thầu viết theo mẫu giả lập; giấy ngoài đời cần chế độ AI.
 - Đếm ngày: ngày đóng thầu là ngày thứ nhất (khoản 32 Điều 4 Luật Đấu thầu 2023).
-- Chưa kiểm mẫu cam kết bảo lãnh theo Thông tư 134/2026 và 168/2026; chưa chọn luật theo ngày phát hành.
+- Chưa kiểm mẫu cam kết bảo lãnh theo Thông tư 79/2025 (đã sửa bởi Thông tư 134/2026); chưa chọn luật theo ngày phát hành.
 - Chưa kiểm: bảng giá, bản vẽ, nhân sự và thiết bị ngoài các loại đã nêu.

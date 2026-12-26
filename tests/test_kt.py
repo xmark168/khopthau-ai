@@ -215,6 +215,11 @@ class NangLuc(unittest.TestCase):
         s.k.giay_moi("cht"); x = next(x for x in s.N.soat(s.k.F, s.k.C, s.hom) if x["ma"] == "cht"); s.assertEqual(x["tt"], K.DO); s.assertIn("BHXH", x["loi"])
         r = s.k.kq()[A, "cht"]; s.assertEqual(r["tt"], K.VANG); s.assertRaises(ValueError, s.k.duyet_muc, A, "cht")
         s.k.thu_nl("bhxh"); s.assertEqual(s.tt()["cht"], K.DO); s.k.thu_nl("ccht"); s.assertEqual(s.tt()["cht"], K.XANH); s.assertEqual(s.k.kq()[A, "cht"]["tt"], K.XANH)
+    def test_bhxh_thieu_chi_can_xem(s):
+        """Không đóng BHXH tại nhà thầu không phải là trượt: vàng, có người duyệt thì qua."""
+        s.k.nghi_viec(); s.k.giay_moi("cht"); s.k.thu_nl("ccht"); x = next(x for x in s.N.soat(s.k.F, s.k.C, s.hom) if x["ma"] == "cht")
+        s.assertEqual((x["tt"], x["sai"]), (K.VANG, False)); s.assertIn("hợp đồng lao động", x["loi"])
+        s.assertEqual(s.k.kq()[A, "cht"]["tt"], K.VANG); s.k.duyet_muc(A, "cht"); s.assertEqual(s.k.kq()[A, "cht"]["tt"], K.XANH)
     def test_thue_lech(s):
         s.k.thu_nl("thue"); s.assertEqual(s.tt()["tc"], K.DO); s.assertEqual(s.k.nl_vua, ["tc"])
         t = gon(D.chu_pdf(s.N.ho_so(s.N.soat(s.k.F, s.k.C, s.hom), s.hom))); s.assertIn("Chưa đưa vào", t); s.assertNotIn("Doanh thu ba năm:", t); s.assertNotIn("Lê Thị Mẫu", t)

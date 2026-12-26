@@ -40,16 +40,18 @@ def nhan_loai(text):
 
 class ViecNL:
     """khai: trường trong kho; chung: trường ở giấy chứng minh; han: các trường ngày hết hạn; ham trả danh sách chỗ lệch."""
-    def __init__(s, ma, ten, khai, chung, ham, han="", goi=""): s.ma, s.ten, s.khai, s.chung, s.ham, s.han, s.goi = ma, ten, khai.split(), chung.split(), ham, han.split(), goi.split()
+    def __init__(s, ma, ten, khai, chung, ham, han="", goi="", nhac=None): s.nhac = nhac; s.ma, s.ten, s.khai, s.chung, s.ham, s.han, s.goi = ma, ten, khai.split(), chung.split(), ham, han.split(), goi.split()
 def _nguoi(t, tt, ds, *cc):
     if not nguoi(tt): return [f"{t} {tt}"]
-    ra = [] if ten(t) in [ten(x) for x in ds.split(";")] else [f"{t} không có trong danh sách đóng BHXH"]
-    return ra + ([f"chứng chỉ hành nghề cấp cho {cc[0]}, không phải {t}"] if cc and ten(cc[0]) != ten(t) else [])
+    return ([f"chứng chỉ hành nghề cấp cho {cc[0]}, không phải {t}"] if cc and ten(cc[0]) != ten(t) else [])
+def _bhxh(t, tt, ds, *cc):
+    """Không có tên trong danh sách BHXH chưa phải là sai: nhà thầu có thể huy động người bằng hợp đồng khác. Chỉ để người xem."""
+    return [] if not nguoi(tt) or ten(t) in [ten(x) for x in ds.split(";")] else [f"{t} không có trong danh sách đóng BHXH của nhà thầu, cần xem hợp đồng lao động hoặc tài liệu chứng minh huy động được"]
 def _thue(*x): return [f"doanh thu {y}: báo cáo tài chính {tien(a)} đ, tờ khai thuế {tien(b)} đ" for y, a, b in zip((2023, 2024, 2025), x[:3], x[3:]) if a != b]
 VIEC = [
  ViecNL("phap_ly", "Tư cách pháp lý và hạng năng lực", "", "dkkd.ten dkkd.mst ccnl.ten ccnl.mst ccnl.hang", lambda a, b, c, d, h: ([] if ten(a) == ten(c) else ["tên trên hai giấy khác nhau"]) + ([] if b == d else ["mã số thuế trên hai giấy khác nhau"]), "ccnl.den"),
- ViecNL("cht", "Chỉ huy trưởng", "cht.ten cht.tt", "bhxh.ds ccht.ten", _nguoi, "ccht.den", "cht"),
- ViecNL("pccc", "Cán bộ PCCC", "pccc.ten pccc.tt", "bhxh.ds", _nguoi, "pccc.den", "pccc"),
+ ViecNL("cht", "Chỉ huy trưởng", "cht.ten cht.tt", "bhxh.ds ccht.ten", _nguoi, "ccht.den", "cht", _bhxh),
+ ViecNL("pccc", "Cán bộ PCCC", "pccc.ten pccc.tt", "bhxh.ds", _nguoi, "pccc.den", "pccc", _bhxh),
  ViecNL("tc", "Doanh thu ba năm", "tc.dt2023 tc.dt2024 tc.dt2025", "thue.dt2023 thue.dt2024 thue.dt2025", _thue, "", "dt"),
  ViecNL("no", "Nghĩa vụ thuế", "", "thue.no", lambda n: [f"còn nợ {tien(n)} đ"] if n else []),
  ViecNL("hd", "Kinh nghiệm: hợp đồng tương tự", "hd.tien hd.xong", "hdon.tien hdon.xong", lambda a, d, b, e: ([] if a <= b else [f"khai {tien(a)} đ, hóa đơn chỉ {tien(b)} đ"]) + ([] if d == e else [f"khai xong {V(d)}, biên bản ghi {V(e)}"]), "", "hd_tien"),
@@ -57,7 +59,7 @@ VIEC = [
  ViecNL("iso", "Quản lý chất lượng", "", "", lambda: [], "iso.den"),
 ]
 def soat(F, C, hom=None):
-    """F: trường trong kho giấy; C: trường ở giấy chứng minh. Trả từng năng lực: đỏ mâu thuẫn hoặc hết hạn, vàng thiếu nguồn hoặc sắp hết, xanh đã kiểm chứng."""
+    """F: trường trong kho giấy; C: trường ở giấy chứng minh. Trả từng năng lực: đỏ mâu thuẫn hoặc hết hạn, vàng thiếu nguồn, cần người xem hoặc sắp hết, xanh đã kiểm chứng."""
     hom, ra = hom or date.today(), []
     lay = lambda k: C.get(k) if k.split(".")[0] in GIAY else F.get(k)
     for v in VIEC:
@@ -65,16 +67,17 @@ def soat(F, C, hom=None):
         bc = [dict(giay=TEN.get(k.split(".")[0]) or {"cht": "Hồ sơ chỉ huy trưởng", "pccc": "Hồ sơ cán bộ PCCC", "tc": "Báo cáo tài chính", "hd": "Hợp đồng tương tự", "tb": "Danh mục thiết bị"}[k.split(".")[0]], v=lay(k)["v"], q=lay(k)["q"]) for k in kh if lay(k)]
         con = min(((date.fromisoformat(lay(k)["v"]) - hom).days for k in v.han if lay(k)), default=None)
         het = min((lay(k)["v"] for k in v.han if lay(k)), default=None)
-        sai = []
+        sai, xem = [], []
         if thieu: tt, loi = VANG, "Chưa có nguồn xác nhận: " + ", ".join(sorted({x for k in thieu for x in [TEN.get(k.split(".")[0], "giấy trong kho")]})) + "."
         else:
-            sai = v.ham(*[lay(k)["v"] for k in v.khai + v.chung])
-            if sai: tt, loi = DO, "Mâu thuẫn: " + "; ".join(sai) + "."
+            gt = [lay(k)["v"] for k in v.khai + v.chung]; sai = v.ham(*gt); xem = v.nhac(*gt) if v.nhac else []
+            if sai: tt, loi = DO, "Mâu thuẫn: " + "; ".join(sai) + "." + (f" Cần xem: {xem[0]}." if xem else "")
             elif con is not None and con < 0: tt, loi = DO, f"Đã hết hạn từ {V(het)}."
+            elif xem: tt, loi = VANG, f"Cần xem: {xem[0]}."
             elif mo: tt, loi = VANG, "Khớp, nhưng có chỗ đọc chưa chắc. Cần người so lại với bản gốc."
             elif con is not None and con <= SAP: tt, loi = VANG, f"Khớp, nhưng hết hạn {V(het)}, còn {con} ngày. Xin lại ngay."
             else: tt, loi = XANH, "Các nguồn khớp nhau" + (f", hạn đến {V(het)}." if het else ".") if v.khai or len(v.chung) > 1 else (f"Còn hạn đến {V(het)}." if het else "Không còn nợ thuế tại ngày xác nhận.")
-        ra.append(dict(ma=v.ma, ten=v.ten, tt=tt, loi=loi, het=het, con=con, bc=bc, luat=v.goi, sai=bool(sai)))
+        ra.append(dict(ma=v.ma, ten=v.ten, tt=tt, loi=loi, het=het, con=con, bc=bc, luat=v.goi, sai=bool(sai), xem=bool(xem)))
     return ra
 def ho_so(kq, hom=None):
     """Bản năng lực gửi ra ngoài (chủ đầu tư tư nhân, ngân hàng, đối tác liên danh): chỉ gồm điều đã kiểm chứng, mỗi dòng kèm nguồn."""

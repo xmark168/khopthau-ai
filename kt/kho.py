@@ -45,6 +45,11 @@ class Kho:
             for m in s.goi if x["sai"] else ():
                 for l in x["luat"]:
                     if (m, l) in ra and ra[m, l]["tt"] == K.XANH: ra[m, l] = dict(tt=K.VANG, loi=ra[m, l]["loi"] + f" Nhưng hồ sơ năng lực chưa khớp. {x['loi']}", nl=True)
+            for m in s.goi if x["xem"] and not x["sai"] else ():          # chỉ cần người xem thì vẫn duyệt được
+                for l in x["luat"]:
+                    if (m, l) in ra and ra[m, l]["tt"] == K.XANH and not ra[m, l].get("nguoi"):
+                        d = s.duyet.get((m, l)) == K.chu_ky(K.THEO_MA[l], m, s.F)
+                        ra[m, l] = dict(tt=K.XANH, loi=ra[m, l]["loi"] + " Đã có người duyệt.", nguoi=True) if d else dict(tt=K.VANG, loi=ra[m, l]["loi"] + " " + x["loi"])
         return ra
     def _doi(s, ten, doi, truoc):
         """So trước/sau; chỉ những cặp trong lan() mới được phép đổi."""
@@ -236,7 +241,10 @@ class Kho:
         s.text[k] = t; s._nap(k, *kq); s._luu(k, b)
         s._doi(f"Nạp file cho {G.TEN[k.split(':')[0]]}.", cu | {x for x in s.F if x.startswith(k + ".")}, truoc)
     def doc_ai(s):
-        with ThreadPoolExecutor(4) as ex: kq = dict(zip(s.text, ex.map(lambda k: D.doc(s.text[k], s._bang(k), s.ai), s.text)))
+        doc = lambda k: D.doc(s.text[k], s._bang(k), s.ai)
+        if s.ai.ncc == "ghi": kq = {k: doc(k) for k in s.text}          # phát lại thì không cần luồng, trình duyệt cũng không có luồng
+        else:
+            with ThreadPoolExecutor(4) as ex: kq = dict(zip(s.text, ex.map(doc, s.text)))
         truoc, giu, cu = s.kq(), {k: v for k, v in s.F.items() if k.startswith("hsmt:")}, set(s.F)
         doi = {f"hsmt:{m}.{t}" for m in s.goi for t in (*D.SUA, "chua_ro", "ai_nghi") if t != "ma" and f"hsmt:{m}.{t}" in giu and giu.get(f"hsmt:{m}.{t}", {}).get("v") != D.doc_luat(s.text[f"hsmt:{m}"], D.HSMT).get(t, {}).get("v")}
         for k, v in kq.items(): s._nap(k, *v)
